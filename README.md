@@ -1,2 +1,2 @@
 # whatiflab
-What If Lab website (privacy policy and terms)
+Website of What If Lab (GitHub Pages): home, videos, publisher, about, privacy policy and terms.
